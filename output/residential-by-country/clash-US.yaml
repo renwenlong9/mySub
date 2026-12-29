@@ -6,20 +6,6 @@ log-level: info
 proxies:
 - name: 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
   type: vless
-  server: 104.21.66.69
-  port: 443
-  uuid: 3e622f73-d655-4d71-911a-d8b9b2a57e98
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: god.vahidedr.workers.dev
-  network: ws
-  ws-opts:
-    path: /?ed=2048
-    headers:
-      Host: god.vahidedr.workers.dev
-- name: 🇺🇸 美国 (United States) 02 (家宽) - xiaohe
-  type: vless
   server: germanyhetz.onlineblog.ir
   port: 443
   uuid: 05b8bddf-ff28-4504-b12a-33df21f52319
@@ -33,13 +19,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
-  - 🇺🇸 美国 (United States) 02 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
-  - 🇺🇸 美国 (United States) 02 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES
